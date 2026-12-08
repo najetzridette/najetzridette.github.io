@@ -30,6 +30,7 @@
 <a class="ul" href="#parcours" style="color: #151515; text-decoration: none; padding: 10px 0">Werdegang</a>
 <a class="ul" href="#pont" style="color: #151515; text-decoration: none; padding: 10px 0">Recht → Tech</a>
 <a class="ul" href="#projets" style="color: #151515; text-decoration: none; padding: 10px 0">Projekte</a>
+<a class="ul" href="#piscines" style="color: #151515; text-decoration: none; padding: 10px 0">Pools</a>
 <a class="ul" href="#competences" style="color: #151515; text-decoration: none; padding: 10px 0">Kompetenzen</a>
 <a class="ul" href="#contact" style="color: #151515; text-decoration: none; padding: 10px 0">Kontakt</a>
 </div>
@@ -330,34 +331,25 @@ Präsentation ansehen
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 26px">
 
 <article class="card rv" style="border-radius: 26px; overflow: hidden; background: #F7F6F3; display: flex; flex-direction: column">
-<div style="background: #DEDBD4; aspect-ratio: 16 / 10; overflow: hidden; position: relative">
-<svg class="vis" viewBox="0 0 160 100" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" shape-rendering="crispEdges" aria-hidden="true" style="display: block">
-<rect x="0" y="0" width="160" height="100" fill="#DEDBD4"></rect>
-<rect x="122" y="18" width="12" height="12" fill="#D9A7AE"></rect>
-<rect x="0" y="0" width="160" height="10" fill="#2B2B29"></rect>
-<rect x="0" y="10" width="160" height="2" fill="#151515"></rect>
-<rect x="0" y="78" width="160" height="22" fill="#2B2B29"></rect>
-<rect x="0" y="76" width="160" height="2" fill="#151515"></rect>
-<rect x="0" y="84" width="160" height="2" fill="#3A3A37"></rect>
-<rect x="44" y="60" width="22" height="4" fill="#8E8A82"></rect>
-<rect x="88" y="48" width="20" height="4" fill="#8E8A82"></rect>
-<polygon points="68,76 72,68 76,76 80,68 84,76" fill="#151515"></polygon>
-<polygon points="110,12 114,20 118,12" fill="#151515"></polygon>
-<rect x="21" y="60" width="6" height="6" fill="#151515"></rect>
-<rect x="20" y="66" width="8" height="6" fill="#7A2E3A"></rect>
-<rect x="20" y="72" width="3" height="4" fill="#151515"></rect>
-<rect x="25" y="72" width="3" height="4" fill="#151515"></rect>
-<rect x="140" y="44" width="2" height="32" fill="#151515"></rect>
-<polygon points="142,44 155,49 142,54" fill="#7A2E3A"></polygon>
-</svg>
-<span style="position: absolute; top: 16px; left: 16px; font-size: 12px; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: #151515; color: #EDEBE6">Laufend</span>
+<div style="background: #151515; aspect-ratio: 16 / 10; overflow: hidden; position: relative">
+<img class="vis" src="triptrap-menu.png" alt="Menü von Trip Trap: die Abflughalle mit der Tafel der 8 Länder" style="width: 100%; height: 100%; display: block; object-fit: cover; object-position: center">
+<span style="position: absolute; z-index: 1; top: 16px; right: 16px; font-size: 12px; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: #7A2E3A; color: #F7F6F3">Abgeschlossen</span>
+<button type="button" data-on-click="{{openTripTrap}}" aria-label="Die Reise ansehen · Trip Trap" style="position: absolute; inset: 0; width: 100%; border: 0; background: transparent; cursor: pointer; display: flex; align-items: flex-end; justify-content: center; padding: 0 0 18px">
+<span class="peek" style="display: inline-flex; align-items: center; gap: 9px; padding: 10px 18px; border-radius: 999px; background: #F7F6F3; color: #151515; font-family: 'Manrope', sans-serif; font-size: 14px; font-weight: 700; box-shadow: 0 10px 30px rgba(21,21,21,0.25)">
+<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"></path></svg>
+Die Reise ansehen
+</span>
+</button>
 </div>
 <div style="padding: 28px; display: flex; flex-direction: column; gap: 14px; flex: 1">
 <div style="display: flex; justify-content: space-between; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 12.5px; color: #5A5852"><span>02 — 2D-Spiel · Java · 3er-Team</span><span>3 Wochen</span></div>
 <h3 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: 42px; line-height: 1; letter-spacing: -0.02em">Trip Trap</h3>
-<p style="margin: 0; font-size: 15.5px; color: #2B2B29">Ein 2D-Spiel im Pixel-Art-Stil, objektorientiert programmiert.</p>
-<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12.5px; color: #5A5852">Java 21 · LibGDX · UML · JUnit · Git</p>
+<p style="margin: 0; font-size: 15.5px; color: #2B2B29">Ein „Rage“-Plattformspiel in Pixel-Art: Ein Reisender umrundet die Welt durch 8 Länder, jedes mit eigener Kulisse, eigenen Fallen und einem Gegenstand, den man in weniger als 3 Minuten einsammeln muss.</p>
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12.5px; color: #5A5852">Java 21 · LibGDX · OOP · Entwurfsmuster · JUnit · Git</p>
 <p style="margin: 0; font-size: 14.5px; color: #2B2B29">Mit Julien Zheng und Teikinui Decian</p>
+<button type="button" data-on-click="{{openTripTrap}}" style="margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0; border: 0; background: transparent; font-family: 'Manrope', sans-serif; font-weight: 600; font-size: 15px; color: #151515; cursor: pointer">Die Reise ansehen
+<svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg>
+</button>
 </div>
 </article>
 
@@ -390,24 +382,40 @@ Spielen
 </article>
 
 <article class="card rv" style="border-radius: 26px; overflow: hidden; background: #F7F6F3; display: flex; flex-direction: column">
-<div style="background: #E4E1DB; aspect-ratio: 16 / 10; overflow: hidden; position: relative">
-<span style="position: absolute; z-index: 1; top: 16px; left: 16px; font-size: 12px; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: #151515; color: #EDEBE6">Laufend</span>
-<div class="vis" aria-hidden="true" style="width: 100%; height: 100%; display: flex; align-items: center; gap: 26px; padding: 28px 34px; box-sizing: border-box">
-<svg width="66" height="104" viewBox="0 0 40 60" fill="none" stroke="#151515" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><rect x="4" y="2" width="32" height="56" rx="5"></rect><path d="M4 22h32M10 10v6M10 28v8"></path><circle cx="28" cy="40" r="1.6" fill="#7A2E3A" stroke="#7A2E3A"></circle></svg>
-<div style="flex: 1; display: flex; flex-direction: column; gap: 11px">
-<div style="height: 12px; width: 44%; border-radius: 6px; background: #8E8A82"></div>
-<div style="height: 12px; width: 36%; margin-left: 28%; border-radius: 6px; background: #B4B0A7"></div>
-<div style="height: 12px; width: 42%; margin-left: 46%; border-radius: 6px; background: #151515"></div>
-<div style="height: 12px; width: 26%; margin-left: 74%; border-radius: 6px; background: #7A2E3A"></div>
-<div style="display: flex; justify-content: space-between; border-top: 1px solid #C9C5BC; padding-top: 7px; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: #5A5852"><span>S1</span><span>S2</span><span>S3</span><span>S4</span></div>
-</div>
-</div>
+<div style="background: #DCE5D8; aspect-ratio: 16 / 10; overflow: hidden; position: relative">
+<span style="position: absolute; z-index: 1; top: 16px; left: 16px; font-size: 12px; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: #7A2E3A; color: #F7F6F3">Abgeschlossen</span>
+<svg class="vis" viewBox="0 0 320 200" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="display: block">
+<rect width="320" height="200" fill="#DCE5D8"></rect>
+<circle cx="250" cy="34" r="74" fill="#C9D8C4"></circle>
+<circle cx="40" cy="190" r="56" fill="#F3D3BC" opacity=".7"></circle>
+<g transform="translate(0 16)">
+<rect x="24" y="24" width="118" height="44" rx="14" fill="#5E7A5A"></rect>
+<text x="46" y="55" font-family="Lora, Georgia, serif" font-style="italic" font-size="27" fill="#F7F1E8">mena</text>
+<circle cx="125" cy="46" r="4" fill="#F2B48C"></circle>
+<text x="25" y="86" font-family="'JetBrains Mono', monospace" font-size="8.6" letter-spacing="2.2" fill="#4E6A4A">CONSULTING</text>
+<text x="25" y="122" font-family="'Bodoni Moda', Georgia, serif" font-size="17" fill="#2F3D2D">GO / NO-GO</text>
+<text x="25" y="140" font-family="'Manrope', sans-serif" font-size="9" fill="#4E6A4A">vernetzter Retro-Kühlschrank</text>
+</g>
+<g transform="translate(176 22)">
+<ellipse cx="52" cy="166" rx="50" ry="6" fill="#B9C9B4"></ellipse>
+<rect x="6" y="0" width="92" height="160" rx="30" fill="#F2B48C"></rect>
+<rect x="6" y="0" width="92" height="160" rx="30" fill="none" stroke="#D99568" stroke-width="2"></rect>
+<path d="M8 58h88" stroke="#D99568" stroke-width="2"></path>
+<rect x="76" y="18" width="7" height="28" rx="3.5" fill="#EEF1EC" stroke="#B8BDB5"></rect>
+<rect x="76" y="70" width="7" height="44" rx="3.5" fill="#EEF1EC" stroke="#B8BDB5"></rect>
+<circle cx="26" cy="72" r="5" fill="#7FB77E"></circle>
+<circle cx="26" cy="72" r="9" fill="none" stroke="#7FB77E" stroke-opacity=".45" stroke-width="2"></circle>
+<text x="18" y="146" font-family="Lora, Georgia, serif" font-style="italic" font-size="13" fill="#9A5E38">Veille</text>
+<rect x="18" y="160" width="10" height="7" rx="2" fill="#B8BDB5"></rect>
+<rect x="76" y="160" width="10" height="7" rx="2" fill="#B8BDB5"></rect>
+</g>
+</svg>
 </div>
 <div style="padding: 28px; display: flex; flex-direction: column; gap: 14px; flex: 1">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12.5px; color: #5A5852">04 — Projektmanagement · Zweierteam</span>
 <h3 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: 42px; line-height: 1; letter-spacing: -0.02em">Smart Fridge</h3>
-<p style="margin: 0; font-size: 15.5px; color: #2B2B29">Ein vernetzter Kühlschrank, gesteuert wie ein echter Beratungsauftrag in einer fiktiven Beratungsfirma, MENA: Projektrahmen, Organisation und Nachverfolgung.</p>
-<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12.5px; color: #5A5852">Projektmanagement · Beratung · Planung</p>
+<p style="margin: 0; font-size: 15.5px; color: #2B2B29">Ein Beratungsauftrag für Smeg, durchgeführt in unserer fiktiven Beratungsfirma MENA Consulting: die GO / NO-GO-Entscheidung für einen vernetzten Retro-Kühlschrank ohne Bildschirm vorbereiten. Projektrahmen, Marktstudie, Projektmanagementplan, Gantt-Diagramm, Budget, Risikoregister und Nachverfolgung in Jira, bis zur Präsentation vor einem Kundengremium. Abschließende Empfehlung: GO, mit pflegenden Angehörigen als Zielgruppe.</p>
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12.5px; color: #5A5852">Projektmanagement · Jira · Gantt · Budget · Risiken</p>
 <p style="margin: 0; font-size: 14.5px; color: #2B2B29">Mit Melda Aslan</p>
 </div>
 </article>
@@ -415,11 +423,88 @@ Spielen
 </div>
 </section>
 
+<section id="piscines" style="background: #151515; color: #EDEBE6">
+<div style="max-width: 1320px; margin: 0 auto; padding: 110px clamp(20px, 4vw, 48px) 120px; display: flex; flex-direction: column; gap: 44px">
+<div class="rv" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px 60px">
+<div style="display: flex; flex-direction: column; gap: 20px; flex: 1 1 420px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #A8A49C">(04) — Seit September 2026</span>
+<h2 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(46px, 5.4vw, 80px); line-height: 0.98; letter-spacing: -0.03em">Meine Epitech-Pools</h2>
+</div>
+<p style="margin: 0; flex: 1 1 380px; max-width: 560px; font-size: 16.5px; color: #C9C5BC">An der Epitech lernt man jede neue Kompetenz in einem „Pool“: einer intensiven Immersion mit täglich bewerteten Übungen, gefolgt von einem Projekt, das vor einer Jury verteidigt wird. Das sind die Pools, die ich seit meinem Beginn absolviert habe.</p>
+</div>
+<ol style="margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 20px">
+<li class="rv" style="list-style: none; border: 1px solid #3A3A37; border-radius: 22px; padding: 26px 26px 24px; display: flex; flex-direction: column; gap: 14px; background: #1C1C1B">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px">
+<span style="font-family: 'Bodoni Moda', serif; font-size: 40px; line-height: 1; color: #D9A7AE">01</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #A8A49C; text-align: right">Sept. 2026</span>
+</div>
+<h3 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 500; font-size: clamp(25px, 2.2vw, 30px); line-height: 1.1; color: #F7F6F3">Python-Bootcamp</h3>
+<p style="margin: 0; font-size: 14.5px; color: #C9C5BC">Grundlagen der Programmierung: Variablen, Bedingungen, Schleifen, Funktionen, Dateien lesen und Fehlerbehandlung.</p>
+<p style="margin: auto 0 0; padding-top: 14px; border-top: 1px solid #3A3A37; display: flex; gap: 10px; font-size: 14px; color: #EDEBE6"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11.5px; color: #D9A7AE; text-transform: uppercase; letter-spacing: 1.2px; padding-top: 2px; flex: 0 0 auto">Projekt →</span><span>Galgenmännchen, mein erstes Spiel, allein in 3 Tagen entwickelt</span></p>
+</li>
+<li class="rv" style="list-style: none; border: 1px solid #3A3A37; border-radius: 22px; padding: 26px 26px 24px; display: flex; flex-direction: column; gap: 14px; background: #1C1C1B">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px">
+<span style="font-family: 'Bodoni Moda', serif; font-size: 40px; line-height: 1; color: #D9A7AE">02</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #A8A49C; text-align: right">Sept. – Okt. 2026</span>
+</div>
+<h3 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 500; font-size: clamp(25px, 2.2vw, 30px); line-height: 1.1; color: #F7F6F3">Web-Bootcamp</h3>
+<p style="margin: 0; font-size: 14.5px; color: #C9C5BC">Shell und Bash, HTML und CSS (Flexbox, Grid, Animationen), JavaScript für das Web, danach React im Selbststudium.</p>
+<p style="margin: auto 0 0; padding-top: 14px; border-top: 1px solid #3A3A37; display: flex; gap: 10px; font-size: 14px; color: #EDEBE6"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11.5px; color: #D9A7AE; text-transform: uppercase; letter-spacing: 1.2px; padding-top: 2px; flex: 0 0 auto">Projekt →</span><span>JobBoard Tanière, Preis für die beste Präsentation</span></p>
+</li>
+<li class="rv" style="list-style: none; border: 1px solid #3A3A37; border-radius: 22px; padding: 26px 26px 24px; display: flex; flex-direction: column; gap: 14px; background: #1C1C1B">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px">
+<span style="font-family: 'Bodoni Moda', serif; font-size: 40px; line-height: 1; color: #D9A7AE">03</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #A8A49C; text-align: right">Okt. 2026</span>
+</div>
+<h3 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 500; font-size: clamp(25px, 2.2vw, 30px); line-height: 1.1; color: #F7F6F3">Java Seminar</h3>
+<p style="margin: 0; font-size: 14.5px; color: #C9C5BC">Objektorientierte Programmierung: Klassen, Vererbung, Interfaces, Polymorphie, Pakete, Exceptions und Tests.</p>
+<p style="margin: auto 0 0; padding-top: 14px; border-top: 1px solid #3A3A37; display: flex; gap: 10px; font-size: 14px; color: #EDEBE6"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11.5px; color: #D9A7AE; text-transform: uppercase; letter-spacing: 1.2px; padding-top: 2px; flex: 0 0 auto">Projekt →</span><span>Trip Trap, ein 2D-Spiel in Java mit LibGDX</span></p>
+</li>
+<li class="rv" style="list-style: none; border: 1px solid #3A3A37; border-radius: 22px; padding: 26px 26px 24px; display: flex; flex-direction: column; gap: 14px; background: #1C1C1B">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px">
+<span style="font-family: 'Bodoni Moda', serif; font-size: 40px; line-height: 1; color: #D9A7AE">04</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #A8A49C; text-align: right">Okt. 2026</span>
+</div>
+<h3 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 500; font-size: clamp(25px, 2.2vw, 30px); line-height: 1.1; color: #F7F6F3">Portfolio-Projekt</h3>
+<p style="margin: 0; font-size: 14.5px; color: #C9C5BC">Eine mehrseitige Website in HTML und CSS, allein konzipiert, programmiert und auf GitHub Pages veröffentlicht.</p>
+<p style="margin: auto 0 0; padding-top: 14px; border-top: 1px solid #3A3A37; display: flex; gap: 10px; font-size: 14px; color: #EDEBE6"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11.5px; color: #D9A7AE; text-transform: uppercase; letter-spacing: 1.2px; padding-top: 2px; flex: 0 0 auto">Projekt →</span><span>Meine erste Website online</span></p>
+</li>
+<li class="rv" style="list-style: none; border: 1px solid #3A3A37; border-radius: 22px; padding: 26px 26px 24px; display: flex; flex-direction: column; gap: 14px; background: #1C1C1B">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px">
+<span style="font-family: 'Bodoni Moda', serif; font-size: 40px; line-height: 1; color: #D9A7AE">05</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #A8A49C; text-align: right">Nov. 2026</span>
+</div>
+<h3 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 500; font-size: clamp(25px, 2.2vw, 30px); line-height: 1.1; color: #F7F6F3">Sysadmin- &amp; Netzwerk-Bootcamp</h3>
+<p style="margin: 0; font-size: 14.5px; color: #C9C5BC">Debian-VMs, Benutzer und Rechte, SSH, fail2ban, nftables-Firewall, Gateway und NAT, DHCP, DNS, Apache, MariaDB, HTTPS, automatische Backups und Ansible.</p>
+<p style="margin: auto 0 0; padding-top: 14px; border-top: 1px solid #3A3A37; display: flex; gap: 10px; font-size: 14px; color: #EDEBE6"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11.5px; color: #D9A7AE; text-transform: uppercase; letter-spacing: 1.2px; padding-top: 2px; flex: 0 0 auto">Projekt →</span><span>Ein vollständiger Webserver, von der VM bis HTTPS</span></p>
+</li>
+<li class="rv" style="list-style: none; border: 1px solid #3A3A37; border-radius: 22px; padding: 26px 26px 24px; display: flex; flex-direction: column; gap: 14px; background: #1C1C1B">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px">
+<span style="font-family: 'Bodoni Moda', serif; font-size: 40px; line-height: 1; color: #D9A7AE">06</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #A8A49C; text-align: right">Nov. – Dez. 2026</span>
+</div>
+<h3 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 500; font-size: clamp(25px, 2.2vw, 30px); line-height: 1.1; color: #F7F6F3">Projektmanagement</h3>
+<p style="margin: 0; font-size: 14.5px; color: #C9C5BC">Projektrahmen, Marktstudie, Projektmanagementplan, Gantt-Diagramm, Budget, Risikoregister und Nachverfolgung in Jira.</p>
+<p style="margin: auto 0 0; padding-top: 14px; border-top: 1px solid #3A3A37; display: flex; gap: 10px; font-size: 14px; color: #EDEBE6"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11.5px; color: #D9A7AE; text-transform: uppercase; letter-spacing: 1.2px; padding-top: 2px; flex: 0 0 auto">Projekt →</span><span>Smart Fridge, ein Beratungsauftrag für Smeg</span></p>
+</li>
+<li class="rv" style="list-style: none; border: 1px solid #3A3A37; border-radius: 22px; padding: 26px 26px 24px; display: flex; flex-direction: column; gap: 14px; background: #1C1C1B">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px">
+<span style="font-family: 'Bodoni Moda', serif; font-size: 40px; line-height: 1; color: #D9A7AE">07</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #A8A49C; text-align: right">Dez. 2026</span>
+</div>
+<h3 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 500; font-size: clamp(25px, 2.2vw, 30px); line-height: 1.1; color: #F7F6F3">DevOps · Docker</h3>
+<p style="margin: 0; font-size: 14.5px; color: #C9C5BC">Eine Abstimmungs-App mit 5 Diensten containerisieren: mehrstufige Dockerfiles, Docker Compose, Netzwerke, Volumes und Verwaltung von Secrets, ohne ein einziges Passwort im Repository.</p>
+<p style="margin: auto 0 0; padding-top: 14px; border-top: 1px solid #3A3A37; display: flex; gap: 10px; font-size: 14px; color: #EDEBE6"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11.5px; color: #D9A7AE; text-transform: uppercase; letter-spacing: 1.2px; padding-top: 2px; flex: 0 0 auto">Projekt →</span><span>Popeye, eine App, die mit einem Befehl bereitgestellt wird</span></p>
+</li>
+</ol>
+</div>
+</section>
+
 <section id="appris" style="background: #7A2E3A; color: #F7F6F3">
 <div style="max-width: 1320px; margin: 0 auto; padding: 110px clamp(20px, 4vw, 48px) 120px; display: flex; flex-direction: column; gap: 44px">
 <div class="rv" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
 <div style="display: flex; flex-direction: column; gap: 20px">
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #E9C9CE">(04)</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #E9C9CE">(05)</span>
 <h2 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(46px, 5.4vw, 80px); line-height: 0.98; letter-spacing: -0.03em">Was mich meine Projekte gelehrt haben</h2>
 </div>
 </div>
@@ -492,7 +577,7 @@ Spielen
 
 <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 34px">
 <div class="rv" style="display: flex; flex-direction: column; gap: 20px">
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #5A5852">(05)</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #5A5852">(06)</span>
 <h2 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(46px, 5.4vw, 80px); line-height: 0.98; letter-spacing: -0.03em">Ein hybrider Werkzeugkasten</h2>
 </div>
 <dl class="rv" style="margin: 0; display: flex; flex-direction: column">
@@ -506,7 +591,7 @@ Spielen
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 6px 24px; padding: 16px 0; border-top: 1px solid #B4B0A7;">
 <dt style="flex: 0 0 150px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #151515; display: flex; align-items: center; gap: 10px"><span style="width: 10px; height: 10px; border-radius: 50%; box-sizing: border-box; flex: 0 0 auto; background: #151515"></span>Entwicklung</dt>
-<dd style="margin: 0; flex: 1 1 240px; font-size: 15px">Python, Java, JavaScript, React, HTML / CSS, SQL, Linux-Terminal, Git &amp; GitHub, Grundlagen der Cybersicherheit</dd>
+<dd style="margin: 0; flex: 1 1 240px; font-size: 15px">Python, Java, JavaScript, React, HTML / CSS, SQL, Linux-Terminal, Git &amp; GitHub, Grundlagen der Cybersicherheit, Docker &amp; Docker Compose, Linux-Administration (Debian, SSH, nftables)</dd>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 6px 24px; padding: 16px 0; border-top: 1px solid #B4B0A7;">
 <dt style="flex: 0 0 150px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #151515; display: flex; align-items: center; gap: 10px"><span style="width: 10px; height: 10px; border-radius: 50%; box-sizing: border-box; flex: 0 0 auto; border: 1px solid #151515"></span>Design</dt>
@@ -598,7 +683,7 @@ Spielen
 <section id="contact" style="background: #151515; color: #EDEBE6; overflow: hidden">
 <div style="max-width: 1320px; margin: 0 auto; padding: 120px clamp(20px, 4vw, 48px) 40px; display: flex; flex-direction: column; gap: 60px">
 <div class="rv" style="display: flex; flex-direction: column; gap: 22px">
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #A8A49C">(06) — Kontakt</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #A8A49C">(07) — Kontakt</span>
 <h2 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(56px, 9vw, 150px); line-height: 0.92; letter-spacing: -0.04em">Schreiben wir<br>das nächste Kapitel.</h2>
 </div>
 <div class="lineX" aria-hidden="true" style="height: 1px; background: #EDEBE6"></div>
@@ -702,6 +787,73 @@ Spielen
 </form>
 
 <p style="margin: 0; padding-top: 16px; border-top: 1px solid #E4E1DB; font-size: 13.5px; color: #5A5852">Für dieses Portfolio angepasste Webversion meines Python-Spiels: gleiche Regeln und dieselbe Liste mit 300 französischen Wörtern. {{recordLabel}}</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div data-if="ttOpen" hidden>
+<div role="dialog" aria-modal="true" aria-label="Trip Trap" style="position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; padding: clamp(10px, 3vw, 40px); box-sizing: border-box">
+<button class="fadein" type="button" data-on-click="{{closeTripTrap}}" aria-label="Präsentation schließen" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: rgba(21,21,21,0.74); backdrop-filter: blur(8px); cursor: pointer"></button>
+<div class="pop" style="position: relative; width: 100%; max-width: 1120px; max-height: 100%; overflow-y: auto; background: #F7F6F3; color: #151515; border-radius: 28px; box-shadow: 0 40px 100px rgba(0,0,0,0.35)">
+<div style="position: sticky; top: 0; z-index: 2; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px clamp(20px, 3vw, 36px); background: rgba(247,246,243,0.94); backdrop-filter: blur(8px); border-bottom: 1px solid #E4E1DB">
+<div style="display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap">
+<span style="font-family: 'Bodoni Moda', serif; font-size: 34px; line-height: 1; letter-spacing: -0.5px">Trip Trap</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12.5px; color: #5A5852">Projekt 02 — 2D-Spiel · 2026</span>
+</div>
+<button class="btn" type="button" data-on-click="{{closeTripTrap}}" aria-label="Schließen" style="width: 48px; height: 48px; flex: 0 0 auto; border-radius: 50%; border: 1px solid #C9C5BC; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#151515" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+</button>
+</div>
+<div style="padding: clamp(18px, 3vw, 36px); display: flex; flex-direction: column; gap: 22px">
+<div style="display: grid; border-radius: 18px; overflow: hidden; background: #151515">
+<template data-list="ttShots" data-as="t">
+<figure aria-hidden="{{t.hidden}}" style="grid-area: 1 / 1; margin: 0; aspect-ratio: 960 / 544; position: relative; background: #151515; opacity: {{t.op}}; transform: scale({{t.sc}}); transition: opacity .6s cubic-bezier(.19,.8,.1,1), transform .6s cubic-bezier(.19,.8,.1,1)">
+<img src="{{t.src}}" alt="{{t.label}}" loading="lazy" style="width: 100%; height: 100%; display: block; object-fit: {{t.fit}}; object-position: center">
+<figcaption style="position: absolute; left: 16px; bottom: 16px; padding: 8px 14px; border-radius: 999px; background: rgba(21,21,21,0.86); color: #EDEBE6; font-size: 13px; font-weight: 600">{{t.label}}</figcaption>
+</figure>
+</template>
+</div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap">
+<button class="btn" type="button" data-on-click="{{prevTripTrap}}" aria-label="Vorheriger Screenshot" style="width: 48px; height: 48px; border-radius: 50%; border: 1px solid #151515; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#151515" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg>
+</button>
+<div style="display: flex; align-items: center; gap: 2px; flex-wrap: wrap; justify-content: center">
+<template data-list="ttShots" data-as="t">
+<button type="button" data-on-click="{{t.go}}" aria-label="Screenshot {{t.n}} : {{t.label}}" style="height: 44px; min-width: 20px; padding: 0 3px; border: 0; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center">
+<span style="display: block; height: 8px; width: {{t.dotW}}px; border-radius: 4px; background: {{t.dotBg}}; transition: width .4s cubic-bezier(.19,.8,.1,1), background-color .4s"></span>
+</button>
+</template>
+</div>
+<div style="display: flex; align-items: center; gap: 14px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #5A5852">{{ttCounter}}</span>
+<button class="btn" type="button" data-on-click="{{nextTripTrap}}" aria-label="Nächster Screenshot" style="width: 48px; height: 48px; border-radius: 50%; border: 0; background: #151515; cursor: pointer; display: flex; align-items: center; justify-content: center">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#EDEBE6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+</button>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 30px 50px; padding-top: 22px; border-top: 1px solid #E4E1DB">
+<div style="flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(30px, 3vw, 42px); line-height: 1.05">Eine Weltreise voller Fallen</h3>
+<p style="margin: 0; font-size: 16px; color: #2B2B29">Trip Trap ist ein „Rage“-Plattformspiel in Pixel-Art, in drei Wochen im Dreierteam entwickelt. Der Spieler ist ein Reisender, der 8 Länder durchquert: Tahiti, China, Tunesien, Vietnam, Sri Lanka, die Türkei, Frankreich und Lappland. In jedem Land muss er einen typischen Gegenstand (eine Chilischote, eine Schale Ramen, ein Croissant …) in weniger als 3 Minuten einsammeln, ohne Extraleben.</p>
+<p style="margin: 0; font-size: 16px; color: #2B2B29">Jedes Land täuscht den Spieler: Böden, die nachgeben, herabstürzende Decken, vertauschte Pfeiltasten in Vietnam, ein vereister Boden in Lappland und sogar ein Croissant, das in Frankreich Flügel verleiht. Ein Todeszähler, eine Medaille pro Land und 25 spöttische Sätze, die das Team aufgenommen hat, runden das Erlebnis ab.</p>
+<p style="margin: 0; font-size: 16px; color: #2B2B29">Technisch: objektorientierte Programmierung in Java 21 mit LibGDX, eine abstrakte Klasse Trap mit 28 Fallen (Polymorphie), Entwurfsmuster wie Template Method und Observer sowie Unit-Tests mit JUnit.</p>
+</div>
+<div style="flex: 1 1 260px; display: flex; flex-direction: column">
+<dl style="margin: 0; display: flex; flex-direction: column">
+<div style="padding: 14px 0; border-top: 1px solid #E4E1DB; display: flex; flex-direction: column; gap: 4px">
+<dt style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7A2E3A; text-transform: uppercase; letter-spacing: 1.5px">Team</dt>
+<dd style="margin: 0; font-size: 15px">Julien Zheng, Teikinui Decian und ich</dd>
+</div><div style="padding: 14px 0; border-top: 1px solid #E4E1DB; display: flex; flex-direction: column; gap: 4px">
+<dt style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7A2E3A; text-transform: uppercase; letter-spacing: 1.5px">Werkzeuge</dt>
+<dd style="margin: 0; font-size: 15px">Java 21, LibGDX, UML, JUnit, Git, PixelLab</dd>
+</div><div style="padding: 14px 0; border-top: 1px solid #E4E1DB; border-bottom: 1px solid #E4E1DB; display: flex; flex-direction: column; gap: 4px">
+<dt style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7A2E3A; text-transform: uppercase; letter-spacing: 1.5px">Präsentation</dt>
+<dd style="margin: 0; font-size: 15px">Als Flug an Bord der „Trip Trap Airlines“ präsentiert und anschließend ausgewählt, um vor den Direktoren vorgestellt zu werden</dd>
+</div>
+</dl>
+</div>
 </div>
 </div>
 </div>
@@ -898,6 +1050,14 @@ td: used && !good ? "line-through" : "none",
 press: function () { self.guessLetter(l); }
 };
 });
+var ttSlide = (g0.ttSlide || 0);
+var ttFiles = ["triptrap-menu.png", "triptrap-tahiti.png", "triptrap-chine.png", "triptrap-tunisie.png", "triptrap-vietnam.png", "triptrap-srilanka.png", "triptrap-turquie.png", "triptrap-france.png", "triptrap-laponie.png", "triptrap-srilanka-death.png", "triptrap-lineup.png"];
+var ttLabels = ["Die Abflughalle: Wahl des Landes und des Schwierigkeitsgrads", "Level 1 · Tahiti", "Level 2 · China", "Level 3 · Tunesien", "Level 4 · Vietnam", "Level 5 · Sri Lanka", "Level 6 · Türkei", "Level 7 · Frankreich", "Level 8 · Lappland", "Bei jedem Tod verspottet dich das Land", "8 Länder, 8 Reisende"];
+var ttTotal = ttFiles.length;
+var ttShots = ttFiles.map(function (src, i) {
+var on = i === ttSlide;
+return { src: src, label: ttLabels[i], fit: src.indexOf("lineup") !== -1 ? "contain" : "cover", n: (i < 9 ? "0" : "") + (i + 1), op: on ? 1 : 0, sc: on ? 1 : 0.97, hidden: on ? "false" : "true", dotW: on ? 26 : 8, dotBg: on ? "#151515" : "#B4B0A7", go: function () { self.setState({ ttSlide: i }); } };
+});
 var g = {};
 for (var gi = 1; gi <= 12; gi++) { g["p" + gi] = pen >= gi ? 1 : 0; }
 var tries = g0.tries || 0;
@@ -919,6 +1079,13 @@ openTaniere: function () { self.setState({ modalOpen: true, slide: 0 }); },
 closeModal: function () { self.setState({ modalOpen: false }); },
 prevSlide: function () { self.setState({ slide: (slide + total - 1) % total }); },
 nextSlide: function () { self.setState({ slide: (slide + 1) % total }); },
+ttOpen: !!g0.ttOpen,
+ttShots: ttShots,
+ttCounter: (ttSlide < 9 ? "0" : "") + (ttSlide + 1) + " / " + (ttTotal < 10 ? "0" : "") + ttTotal,
+openTripTrap: function () { self.setState({ ttOpen: true, ttSlide: 0 }); },
+closeTripTrap: function () { self.setState({ ttOpen: false }); },
+prevTripTrap: function () { self.setState({ ttSlide: (ttSlide + ttTotal - 1) % ttTotal }); },
+nextTripTrap: function () { self.setState({ ttSlide: (ttSlide + 1) % ttTotal }); },
 gameOpen: !!g0.gameOpen,
 openGame: function () { self.setState({ gameOpen: true }); },
 closeGame: function () { self.setState({ gameOpen: false }); },
